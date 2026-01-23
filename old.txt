@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>AR Product</title>
+
+  <!-- A-Frame + AR -->
+  <script src="https://aframe.io/releases/1.5.0/aframe.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/gh/AR-js-org/AR.js/aframe/build/aframe-ar.js"></script>
+</head>
+
+<body style="margin:0; overflow:hidden;">
+  <a-scene embedded arjs>
+    <a-entity 
+      gltf-model="3d wallet-compressed.glb"
+      scale="0.5 0.5 0.5"
+      position="0 0 0">
+    </a-entity>
+
+    <a-marker-camera preset="hiro"></a-marker-camera>
+  </a-scene>
+</body>
+</html>
